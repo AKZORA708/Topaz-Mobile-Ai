@@ -1,0 +1,6 @@
+{
+  "name": "Topaz Mobile AI",
+  "description": "Hardware-accelerated Android video enhancement studio with GPU upscaling, denoising, sharpening, color grading, frame-rate conversion, and before/after comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Topaz Mobile AI</string>
+    <string name="tagline">Cinematic AI Video Studio</string>
+    <string name="nav_home">Studio</string>
+    <string name="nav_enhance">Enhance</string>
+    <string name="nav_compare">Compare</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_import_video">Import Video</string>
+    <string name="action_export_video">Export Video</string>
+    <string name="action_start_processing">Render Enhanced Video</string>
+    <string name="action_cancel_processing">Cancel Render</string>
+    <string name="notification_channel_name">Video Processing</string>
+    <string name="notification_channel_desc">Shows live progress while videos are being enhanced and encoded.</string>
+    <string name="cd_app_logo">Topaz Mobile AI Logo</string>
+    <string name="cd_video_preview">Video Preview Player</string>
+    <string name="cd_comparison_slider">Before and After comparison divider</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete_project">Delete project</string>
+    <string name="cd_open_project">Open project</string>
+    <string name="cd_share_video">Share enhanced video</string>
+    <string name="cd_save_to_folder">Save video to folder</string>
+    <string name="cd_import_model">Import TFLite AI model</string>
+    <string name="error_no_video_selected">Select a video to start enhancing.</string>
+    <string name="error_unsupported_video">Could not read video stream. Ensure the file is MP4, MOV, MKV, or AVI supported by your device decoder.</string>
+    <string name="cloud_not_configured">Cloud GPU backend is not configured. Configure a real HTTPS endpoint in Settings to enable remote processing.</string>
+    <string name="model_status_gpu_shader">Hardware GPU Shader Engine (Active)</string>
+    <string name="model_status_no_tflite">No custom .tflite model loaded</string>
+</resources>
